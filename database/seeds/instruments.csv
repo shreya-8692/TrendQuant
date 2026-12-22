@@ -1,0 +1,57 @@
+kind,symbol,provider_symbol,name,exchange,sector,industry,currency
+stock,RELIANCE,RELIANCE.NS,Reliance Industries,NSE,Energy,Integrated oil and gas,INR
+stock,TCS,TCS.NS,Tata Consultancy Services,NSE,Technology,IT services,INR
+stock,INFY,INFY.NS,Infosys,NSE,Technology,IT services,INR
+stock,HDFCBANK,HDFCBANK.NS,HDFC Bank,NSE,Financial Services,Private banks,INR
+stock,ICICIBANK,ICICIBANK.NS,ICICI Bank,NSE,Financial Services,Private banks,INR
+stock,SBIN,SBIN.NS,State Bank of India,NSE,Financial Services,Public sector banks,INR
+stock,ITC,ITC.NS,ITC,NSE,Consumer Staples,Diversified consumer goods,INR
+stock,LT,LT.NS,Larsen & Toubro,NSE,Industrials,Engineering and construction,INR
+stock,AXISBANK,AXISBANK.NS,Axis Bank,NSE,Financial Services,Private banks,INR
+stock,BHARTIARTL,BHARTIARTL.NS,Bharti Airtel,NSE,Communication Services,Telecom,INR
+stock,MARUTI,MARUTI.NS,Maruti Suzuki India,NSE,Consumer Discretionary,Automobiles,INR
+stock,SUNPHARMA,SUNPHARMA.NS,Sun Pharmaceutical Industries,NSE,Healthcare,Pharmaceuticals,INR
+stock,WIPRO,WIPRO.NS,Wipro,NSE,Technology,IT services,INR
+stock,HCLTECH,HCLTECH.NS,HCL Technologies,NSE,Technology,IT services,INR
+stock,NTPC,NTPC.NS,NTPC,NSE,Utilities,Power generation,INR
+stock,POWERGRID,POWERGRID.NS,Power Grid Corporation of India,NSE,Utilities,Power transmission,INR
+stock,TATAMOTORS,TATAMOTORS.NS,Tata Motors (legacy provider symbol),NSE,Consumer Discretionary,Automobiles,INR
+stock,TMPV,TMPV.NS,Tata Motors Passenger Vehicles,NSE,Consumer Discretionary,Automobiles,INR
+stock,BAJFINANCE,BAJFINANCE.NS,Bajaj Finance,NSE,Financial Services,Consumer finance,INR
+stock,KOTAKBANK,KOTAKBANK.NS,Kotak Mahindra Bank,NSE,Financial Services,Private banks,INR
+stock,TITAN,TITAN.NS,Titan Company,NSE,Consumer Discretionary,Jewellery,INR
+stock,ULTRACEMCO,ULTRACEMCO.NS,UltraTech Cement,NSE,Materials,Cement,INR
+stock,TATASTEEL,TATASTEEL.NS,Tata Steel,NSE,Materials,Steel,INR
+stock,M&M,M&M.NS,Mahindra & Mahindra,NSE,Consumer Discretionary,Automobiles,INR
+stock,RELIANCE,RELIANCE.BO,Reliance Industries,BSE,Energy,Integrated oil and gas,INR
+stock,ADANIENT,ADANIENT.NS,Adani Enterprises Ltd.,NSE,Materials,Metals & Mining,INR
+stock,ADANIPORTS,ADANIPORTS.NS,Adani Ports and Special Economic Zone Ltd.,NSE,Industrials,Services,INR
+stock,APOLLOHOSP,APOLLOHOSP.NS,Apollo Hospitals Enterprise Ltd.,NSE,Healthcare,Healthcare,INR
+stock,ASIANPAINT,ASIANPAINT.NS,Asian Paints Ltd.,NSE,Consumer Discretionary,Consumer Durables,INR
+stock,BSE,BSE.NS,BSE Ltd.,NSE,Financial Services,Financial Services,INR
+stock,BAJAJ-AUTO,BAJAJ-AUTO.NS,Bajaj Auto Ltd.,NSE,Consumer Discretionary,Automobile and Auto Components,INR
+stock,BAJAJFINSV,BAJAJFINSV.NS,Bajaj Finserv Ltd.,NSE,Financial Services,Financial Services,INR
+stock,BEL,BEL.NS,Bharat Electronics Ltd.,NSE,Industrials,Capital Goods,INR
+stock,CIPLA,CIPLA.NS,Cipla Ltd.,NSE,Healthcare,Healthcare,INR
+stock,COALINDIA,COALINDIA.NS,Coal India Ltd.,NSE,Energy,Oil Gas & Consumable Fuels,INR
+stock,DRREDDY,DRREDDY.NS,Dr. Reddy's Laboratories Ltd.,NSE,Healthcare,Healthcare,INR
+stock,EICHERMOT,EICHERMOT.NS,Eicher Motors Ltd.,NSE,Consumer Discretionary,Automobile and Auto Components,INR
+stock,ETERNAL,ETERNAL.NS,Eternal Ltd.,NSE,Consumer Discretionary,Consumer Services,INR
+stock,GRASIM,GRASIM.NS,Grasim Industries Ltd.,NSE,Materials,Construction Materials,INR
+stock,HDFCLIFE,HDFCLIFE.NS,HDFC Life Insurance Company Ltd.,NSE,Financial Services,Financial Services,INR
+stock,HINDALCO,HINDALCO.NS,Hindalco Industries Ltd.,NSE,Materials,Metals & Mining,INR
+stock,HINDUNILVR,HINDUNILVR.NS,Hindustan Unilever Ltd.,NSE,Consumer Staples,Fast Moving Consumer Goods,INR
+stock,INDIGO,INDIGO.NS,InterGlobe Aviation Ltd.,NSE,Industrials,Services,INR
+stock,JSWSTEEL,JSWSTEEL.NS,JSW Steel Ltd.,NSE,Materials,Metals & Mining,INR
+stock,JIOFIN,JIOFIN.NS,Jio Financial Services Ltd.,NSE,Financial Services,Financial Services,INR
+stock,MAXHEALTH,MAXHEALTH.NS,Max Healthcare Institute Ltd.,NSE,Healthcare,Healthcare,INR
+stock,NESTLEIND,NESTLEIND.NS,Nestle India Ltd.,NSE,Consumer Staples,Fast Moving Consumer Goods,INR
+stock,ONGC,ONGC.NS,Oil & Natural Gas Corporation Ltd.,NSE,Energy,Oil Gas & Consumable Fuels,INR
+stock,SBILIFE,SBILIFE.NS,SBI Life Insurance Company Ltd.,NSE,Financial Services,Financial Services,INR
+stock,SHRIRAMFIN,SHRIRAMFIN.NS,Shriram Finance Ltd.,NSE,Financial Services,Financial Services,INR
+stock,TATACONSUM,TATACONSUM.NS,Tata Consumer Products Ltd.,NSE,Consumer Staples,Fast Moving Consumer Goods,INR
+stock,TECHM,TECHM.NS,Tech Mahindra Ltd.,NSE,Technology,Information Technology,INR
+stock,TRENT,TRENT.NS,Trent Ltd.,NSE,Consumer Discretionary,Consumer Services,INR
+index,NIFTY50,^NSEI,NIFTY 50,NSE,,,INR
+index,SENSEX,^BSESN,SENSEX,BSE,,,INR
+index,BANKNIFTY,^NSEBANK,BANK NIFTY,NSE,,,INR

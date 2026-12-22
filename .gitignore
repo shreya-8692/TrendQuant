@@ -1,0 +1,15 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+coverage/
+*.log
+
+# Locally trained weights, datasets and TensorBoard runs
+ml-engine/artifacts/

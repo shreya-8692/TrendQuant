@@ -1,0 +1,15 @@
+import { readPaper } from './paperService'
+
+const load = (path) => (signal, session, params) => readPaper(path, signal, session, params)
+export const getPortfolio = load('/portfolio/summary')
+export const getPerformance = load('/portfolio/performance')
+export const getAllocation = load('/portfolio/allocation')
+export const getBenchmark = load('/portfolio/benchmark')
+export const getDrawdown = load('/portfolio/drawdown')
+export const getTradingSummary = load('/analytics/trading-summary')
+export const getProfitLoss = load('/analytics/profit-loss')
+export const getRiskMetrics = load('/analytics/risk-metrics')
+export const getTradePerformance = load('/analytics/trade-performance')
+export const getCalendar = load('/analytics/trading-calendar')
+export const getJournal = load('/journal')
+export const getExecutedTrades = load('/trades')
